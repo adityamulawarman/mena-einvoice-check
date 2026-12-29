@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mena-einvoice-check"
+version = "0.1.0"
+description = "Free CLI for ZATCA Phase 2 C14N11 InvoiceHash & TLV QR decoding, with optional cloud 6-regime Schematron + Auto-Fix audit."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+keywords = ["zatca", "myinvois", "peppol", "pint-ae", "pint-sg", "e-invoice", "ubl", "qr", "c14n11"]
+dependencies = [
+    "lxml>=5.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/adityamulawarman/mena-einvoice-check"
+"Bug Samples" = "https://github.com/adityamulawarman/mena-asean-einvoice-bug-samples"
+"Cloud Validator API" = "https://apify.com/aditya.mulawarman/mena-asean-einvoice-validator"
+
+[project.scripts]
+mena-einvoice-check = "mena_einvoice_check.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mena_einvoice_check*"]

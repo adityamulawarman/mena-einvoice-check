@@ -1,0 +1,2 @@
+[console_scripts]
+mena-einvoice-check = mena_einvoice_check.cli:main
